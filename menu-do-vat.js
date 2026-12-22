@@ -14,7 +14,7 @@
     'di-day-di-do': [['🧭', 'Đi đây đó', '#di-day-di-do'], ['☁️', 'Anh yêu nắng hay yêu em?', '#bai-hat:r6IUzZCaynQ'], ['🍃', 'Thở đi nhẹ một kiếp người', '#bai-hat:VtI6BtRhSJE'], ['🌍', 'Trái đất này ta đến một lần thôi', '#bai-hat:jYRa-MkkHow']],
     'bep-co-ky': [['🫙', 'Bếp Cô Kỹ', '#bep-co-ky'], ['🛒', 'Đặt món nhà làm', 'https://bepcoky.com/#dat-hang'], ['📖', 'Kiến thức bếp', 'https://bepcoky.com/kien-thuc/'], ['▶️', 'Kênh YouTube @bepcoky', 'https://bepcoky.com/youtube/']],
     've-em': [['👩‍🍳', 'Về em', '#ve-em'], ['📒', 'Nhật ký', '#nhat-ky'], ['😂', 'Vợ là sếp – chồng là nhất', '#bai-hat:5JOihj8f0yc']],
-    'moi-tra-sua': [['🧋', 'Mời Kỹ ly trà sữa', '#moi-tra-sua'], ['❓', 'Hướng dẫn', '#huong-dan'], ['📲', 'Cài lên điện thoại', '#cai-dat']],
+    'moi-chia-se': [['🎁', 'Rủ bạn', '#moi-chia-se'], ['❓', 'Hướng dẫn', '#huong-dan'], ['📲', 'Cài lên điện thoại', '#cai-dat']],
     'triet-ly': [['🙏', 'Những điều em tin', '#triet-ly'], ['🎵', 'Bài hát về em', '#bai-hat'], ['📒', 'Nhật ký', '#nhat-ky']],
     'nhat-ky': [['📒', 'Nhật ký', '#nhat-ky'], ['🫙', 'Bếp Cô Kỹ', '#bep-co-ky'], ['📖', 'Kiến thức bếp', 'https://bepcoky.com/kien-thuc/']],
     'tin-moi': function () { return window.TIN_MOI_NHANH ? window.TIN_MOI_NHANH() : [['📒', 'Nhật ký', '#nhat-ky']]; },
