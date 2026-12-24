@@ -13,7 +13,6 @@ Tách từ bepcoky.com ngày 03/12/2026. **bepcoky.com chỉ còn bán hàng và
 | `loi-chao.js` | Lời chào đầu trang (giọng gốc của Cô Kỹ) |
 | `menu-do-vat.js` | Nhánh tỏa ra khi bấm đồ vật trong căn bếp |
 | `tin-moi.js` | Bảng Tin mới + loa nhận đơn (nút đặt món dẫn sang bepcoky.com) |
-| `tra-sua.js` | Mời Kỹ ly trà sữa (VietQR) |
 | `lich.js`, `giao-dien.js` | Lịch âm – tuần trăng; ảnh xem to, menu |
 | `img/` | Ảnh (bản sao từ kho bepcoky) |
 
